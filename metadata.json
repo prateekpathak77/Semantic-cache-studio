@@ -1,0 +1,6 @@
+{
+  "name": "Semantic Cache Studio",
+  "description": "Interactive semantic cache workbench and production-ready Python implementation using the official google-genai SDK, gemini-embedding-2, and cosine similarity lookup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

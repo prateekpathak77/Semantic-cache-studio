@@ -1,0 +1,8 @@
+{
+  "similarityThreshold": 0.9,
+  "ttlSeconds": 3600,
+  "maxEntries": 1000,
+  "generationModel": "gemini-helium",
+  "contradictionGuard": true,
+  "calibration": null
+}

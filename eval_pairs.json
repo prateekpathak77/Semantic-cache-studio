@@ -1,0 +1,226 @@
+[
+  {
+    "id": "p01",
+    "category": "paraphrase",
+    "query_a": "How do I reset my password?",
+    "query_b": "I forgot my login password, how can I change it?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p02",
+    "category": "paraphrase",
+    "query_a": "How do I cancel my subscription?",
+    "query_b": "What are the steps to end my recurring plan?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p03",
+    "category": "paraphrase",
+    "query_a": "How can I update my credit card on file?",
+    "query_b": "Where do I change my payment method for billing?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p04",
+    "category": "paraphrase",
+    "query_a": "Where can I download my past invoices?",
+    "query_b": "How do I get PDF receipts for previous billing cycles?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p05",
+    "category": "paraphrase",
+    "query_a": "How do I invite a teammate to my workspace?",
+    "query_b": "How can I add a new team member to our organization?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p06",
+    "category": "paraphrase",
+    "query_a": "What is the API rate limit for the free tier?",
+    "query_b": "How many requests per minute are allowed on the free plan?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p07",
+    "category": "paraphrase",
+    "query_a": "How do I generate a new API key?",
+    "query_b": "Where can I create an access token for the REST API?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p08",
+    "category": "paraphrase",
+    "query_a": "How do I export my data as CSV?",
+    "query_b": "Can I download my account records in CSV format?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p09",
+    "category": "paraphrase",
+    "query_a": "How do I enable dark mode in settings?",
+    "query_b": "Where do I switch the interface to the dark theme?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p10",
+    "category": "paraphrase",
+    "query_a": "What time zone are scheduled reports sent in?",
+    "query_b": "Which timezone is used for automated report delivery?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p11",
+    "category": "paraphrase",
+    "query_a": "How do I contact customer support?",
+    "query_b": "What is the best way to reach your help desk team?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p12",
+    "category": "paraphrase",
+    "query_a": "Why did my login session expire?",
+    "query_b": "Why was I automatically signed out of my account?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p13",
+    "category": "paraphrase",
+    "query_a": "How do I turn on email notifications?",
+    "query_b": "How can I activate alert emails for my account?",
+    "expected": "HIT"
+  },
+  {
+    "id": "p14",
+    "category": "paraphrase",
+    "query_a": "Does SSO support SAML 2.0?",
+    "query_b": "Is SAML 2.0 supported for single sign-on?",
+    "expected": "HIT"
+  },
+  {
+    "id": "c01",
+    "category": "entity_flip",
+    "query_a": "Reset password for admin",
+    "query_b": "Reset password for guest",
+    "expected": "MISS"
+  },
+  {
+    "id": "c02",
+    "category": "entity_flip",
+    "query_a": "How do I reset my login password?",
+    "query_b": "How do I reset my billing password?",
+    "expected": "MISS"
+  },
+  {
+    "id": "c03",
+    "category": "negation",
+    "query_a": "How do I enable two-factor authentication?",
+    "query_b": "How do I disable two-factor authentication?",
+    "expected": "MISS"
+  },
+  {
+    "id": "c04",
+    "category": "negation",
+    "query_a": "Allow external webhooks from third-party apps",
+    "query_b": "Block external webhooks from third-party apps",
+    "expected": "MISS"
+  },
+  {
+    "id": "c05",
+    "category": "entity_flip",
+    "query_a": "Deploy this release to production",
+    "query_b": "Deploy this release to staging",
+    "expected": "MISS"
+  },
+  {
+    "id": "c06",
+    "category": "negation",
+    "query_a": "Include archived projects in the export",
+    "query_b": "Exclude archived projects from the export",
+    "expected": "MISS"
+  },
+  {
+    "id": "c07",
+    "category": "entity_flip",
+    "query_a": "Grant read-only access to the database",
+    "query_b": "Grant write access to the database",
+    "expected": "MISS"
+  },
+  {
+    "id": "c08",
+    "category": "negation",
+    "query_a": "Make the repository public",
+    "query_b": "Make the repository private",
+    "expected": "MISS"
+  },
+  {
+    "id": "c09",
+    "category": "direction_flip",
+    "query_a": "Increase the API timeout limit",
+    "query_b": "Decrease the API timeout limit",
+    "expected": "MISS"
+  },
+  {
+    "id": "c10",
+    "category": "negation",
+    "query_a": "Delete the backup snapshot from yesterday",
+    "query_b": "Restore the backup snapshot from yesterday",
+    "expected": "MISS"
+  },
+  {
+    "id": "c11",
+    "category": "negation",
+    "query_a": "Can I transfer ownership of my organization?",
+    "query_b": "I cannot transfer ownership of my organization",
+    "expected": "MISS"
+  },
+  {
+    "id": "c12",
+    "category": "entity_flip",
+    "query_a": "Approve refund for annual plan",
+    "query_b": "Approve charge for annual plan",
+    "expected": "MISS"
+  },
+  {
+    "id": "c13",
+    "category": "negation",
+    "query_a": "Turn on automatic invoice renewals",
+    "query_b": "Turn off automatic invoice renewals",
+    "expected": "MISS"
+  },
+  {
+    "id": "c14",
+    "category": "entity_flip",
+    "query_a": "Revoke API key for service A",
+    "query_b": "Revoke API key for service B",
+    "expected": "MISS"
+  },
+  {
+    "id": "c15",
+    "category": "direction_flip",
+    "query_a": "Send notification before the billing cycle ends",
+    "query_b": "Send notification after the billing cycle ends",
+    "expected": "MISS"
+  },
+  {
+    "id": "c16",
+    "category": "negation",
+    "query_a": "Is audit logging enabled by default?",
+    "query_b": "Is audit logging not enabled by default?",
+    "expected": "MISS"
+  },
+  {
+    "id": "c17",
+    "category": "entity_flip",
+    "query_a": "Upgrade workspace from free to enterprise",
+    "query_b": "Downgrade workspace from enterprise to free",
+    "expected": "MISS"
+  },
+  {
+    "id": "c18",
+    "category": "negation",
+    "query_a": "Add IP address to the allowlist",
+    "query_b": "Remove IP address from the allowlist",
+    "expected": "MISS"
+  }
+]
