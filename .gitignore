@@ -6,3 +6,27 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Local credentials and private signing material
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+credentials.local.json
+service-account.json
+serviceAccountKey.json
+*-service-account.json
+.npmrc
+.pypirc
+
+# Local databases, caches and debugging exports
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/
+.venv/
+venv/
